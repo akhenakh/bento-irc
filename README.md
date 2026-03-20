@@ -124,5 +124,5 @@ The plugin includes an embedded mock IRC TCP server to verify connection multipl
 Run the tests using standard Go tools:
 
 ```bash
-go test -v ./plugins/...
+go test -v ./...
 ```
